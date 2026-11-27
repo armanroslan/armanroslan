@@ -1,10 +1,10 @@
 # 👋 Hello, I'm Muhammad Arman
 <a href="(https://www.linkedin.com/in/muhdarman/)"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I'm an IT Executive based in Petaling Jaya, Selangor, Malaysia, with a degree in Computer Networks from UiTM Arau. By day I run Active Directory, MFA, endpoint support and SharePoint. After hours I build security labs and automation projects to grow into a security role.
+I'm an IT Executive based in Petaling Jaya, Selangor, Malaysia. My work covers Active Directory administration, end-user technical support, IT asset management, SharePoint, and basic network troubleshooting. I have a strong interest in cybersecurity and I'm building my career toward it. I hold a degree in Computer Networks from UiTM Arau along with Cisco certifications. Feel free to contact me via LinkedIn or email if you have any questions about my projects or want to connect.
 
 ## 🎯 Objective
-I'm moving from general IT into cybersecurity, aiming for a Security Operations Center (SOC) Tier 1 Analyst role. My networking background and hands-on admin experience give me a solid base for triaging alerts and investigating incidents.
+I'm moving from general IT into cybersecurity, aiming for a Tier 1 SOC or Cybersecurity analyst role. My networking background and hands-on admin experience give me a solid base for triaging alerts and investigating incidents.
 
 ## 🧠 Skills
 
